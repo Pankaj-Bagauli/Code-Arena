@@ -6,7 +6,8 @@ compilerRoute.post("/data", async (req,res) => {
 
   const {currentLanguage,code,input} = req.body;
   console.log(req.body);
-  const RAPID_API_KEY = "4f79ead884msh3f9bbb263a53edcp1ecb16jsn918b4dea2f06"
+  const RAPID_API_KEY = "4f79ead884msh3f9bbb263a53edcp1ecb16jsn"
+  //enter your api keys
   const Base_URl = "https://judge0-ce.p.rapidapi.com"
   let language_id = 71;
 
